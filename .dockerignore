@@ -1,0 +1,22 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.git
+.github
+.idea
+.vscode
+target
+tests
+docs
+config
+compose*.yml
+compose*.yaml
+README*
+LICENSE*
+.env
+.env.*
+**/.env
+**/.env.*
+*.key
+*.pem
+*.p12
+*.log
+coverage
